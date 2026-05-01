@@ -1,2 +1,2 @@
 # khanrepository
-a simple calculate made by using html , css , java 
+a simple calculator made by using html , css , java 
